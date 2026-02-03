@@ -1,0 +1,160 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #343a40;
+  min-height: 100vh;
+  padding-top: 1rem;
+  position: fixed;
+  transition: all 0.3s;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background: #495057;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 1rem;
+  transition: all 0.3s;
+}
+
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Card Hover Effect */
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Sidebar Toggle */
+.sidebar.hide {
+  margin-left: -250px;
+}
+
+.main-content.full {
+  margin-left: 0;
+}
+
+/* Chart */
+#attendanceChart {
+  height: 250px;
+}
+
+/* Loader */
+#loader {
+  display: none;
+}
+
+/* Dark Mode */
+body.dark-theme {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-theme .card {
+  background-color: #1e1e1e;
+}
+
+body.dark-theme .sidebar {
+  background-color: #1c1c1c;
+}
+
+body.dark-theme .sidebar a:hover {
+  background-color: #333;
+}
+
+body.dark-theme table {
+  color: #e0e0e0;
+}
+
+
+
+
+
+
+
+/* body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+  text-align: center;
+}
+header {
+  background-color: #0056b3;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 22px;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 20px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.dashboard {
+  padding: 20px;
+}
+.employee-management, .employee-list, .attendance-section {
+  margin: 20px auto;
+  width: 80%;
+  background: white;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+th {
+  background-color: #007bff;
+  color: white;
+} */
